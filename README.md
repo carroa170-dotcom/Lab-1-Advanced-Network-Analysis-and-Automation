@@ -69,7 +69,7 @@ In this laboratory, I successfully demonstrated the lifecycle of a network servi
 
 Key Finding: While manual tools are useful for verification, custom Python automation provides the most efficient way to audit large-scale networks with minimal traffic noise, as proven by the Wireshark packet analysis in Phase 4.
 
-## 8. Conclusion & Future Development
+## 8. Conclusion
 The transition from using general-purpose tools (Nmap) to custom Python scripting marks a significant step in network security proficiency. I have proven that I can not only identify a service but also programmatically interact with the underlying TCP/IP stack.
 
 ## 9. References & Tools Used
